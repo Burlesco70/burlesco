@@ -6,9 +6,7 @@
   <requires>
     <import addon="xbmc.addon" version="12.0.0"/>
   </requires>
-  <extension point="xbmc.addon.repository"
-             name="Burlesco"
-             path="https://Burlesco70.github.io/burlesco">
+  <extension point="xbmc.addon.repository">
     <dir>
       <info compressed="false">https://Burlesco70.github.io/burlesco/addons.xml</info>
       <checksum>https://Burlesco70.github.io/burlesco/addons.xml.md5</checksum>
