@@ -78,6 +78,8 @@ def make_source_zip(addon_dir, version):
                 full = os.path.join(root, name)
                 rel = os.path.relpath(full, base)
                 z.write(full, '%s/%s' % (addon_id, rel.replace('\\', '/')))
+    # copia il repository zip anche nella root per visibilità in Kodi File Manager
+    shutil.copy2(out_zip, os.path.join(OUT, os.path.basename(out_zip)))
     return out_zip
 
 
